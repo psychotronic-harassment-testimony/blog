@@ -1,6 +1,6 @@
 # **AUS NIEDER-ERLENBACH** **AN DIE WELT**
 
-
+[PDF Version](../../assets/pdf/PSA_DE_final.pdf)
 
 ## **Vorabveröffentlichung • Internationale PSA** **Inhaltsverzeichnis**
 

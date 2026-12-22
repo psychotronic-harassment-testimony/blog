@@ -1,6 +1,6 @@
 # **FROM NIEDER-ERLENBACH** **TO THE WORLD**
 
-
+[PDF Version](../../assets/pdf/PSA_EN_final.pdf)
 
 ## **Preliminary release • International PSA** **Contents**
 
