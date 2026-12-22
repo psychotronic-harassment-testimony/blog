@@ -1,36 +1,34 @@
-# A Personal Testimony and a Call for Independent Investigation
+# Public Service Announcements
 
-**Public Service Announcements | Öffentliche Mitteilungen**
+### Öffentliche Mitteilungen
+
+An independent publication documenting personal testimony
+and calling for an impartial, evidence-based investigation.
+
+Eine unabhängige Veröffentlichung zur Dokumentation
+persönlicher Erfahrungen und zum Aufruf einer
+unvoreingenommenen, evidenzbasierten Untersuchung.
 
 ---
 
 ## 🇬🇧 English
 
-Welcome to this independent publication dedicated to personal
-testimony, public awareness and the call for an impartial,
-evidence-based investigation.
-
-This publication aims to encourage informed discussion,
-transparency, accountability and respect for human rights.
-
-Please select the English publication from the page overview below.
+**[Read the Public Service Announcement](https://github.com/psychotronic-harassment-testimony/blog/blob/main/pages/English/PSA_EN_final.md)**
 
 ---
 
 ## 🇩🇪 Deutsch
 
-# Ein persönlicher Erfahrungsbericht und ein Aufruf zur unabhängigen Untersuchung
-
-Diese unabhängige Veröffentlichung dient der Dokumentation
-persönlicher Erfahrungen, der öffentlichen Aufklärung und
-dem Aufruf zu einer unvoreingenommenen, evidenzbasierten
-Untersuchung.
-
-Im Mittelpunkt stehen Transparenz, Verantwortlichkeit,
-Menschenrechte und eine sachliche öffentliche Diskussion.
-
-**[Zur deutschsprachigen Veröffentlichung](pages/Deutsch/)**
+**[Öffentliche Mitteilung lesen](https://github.com/psychotronic-harassment-testimony/blog/blob/main/pages/Deutsch/PSA_DE_final.md)**
 
 ---
 
-## Publications | Veröffentlichungen
+## Releases | Veröffentlichungen
+
+[View all releases / Alle Veröffentlichungen ansehen](https://github.com/psychotronic-harassment-testimony/blog/releases)
+
+---
+
+*Transparency · Accountability · Human Rights*
+
+*Transparenz · Verantwortlichkeit · Menschenrechte*
